@@ -19,7 +19,7 @@ const projects = [
     no: '02', title: '绿意留香', type: 'AI 产品视觉 / 香氛', size: 'two-up-project',
     images: ['/works/green-beauty.png', '/works/green-fragrance.png']
   },
-  { no: '03', title: '抹茶新境', type: 'AI 产品视觉 / 食品', image: '/works/matcha-dessert.png', size: '' },
+  { no: '03', title: '抹茶新境', type: 'AI 产品视觉 / 食品', image: '/works/matcha-dessert.webp', size: '' },
 ]
 
 const skills = [

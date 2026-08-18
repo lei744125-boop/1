@@ -1,0 +1,43 @@
+@keyframes hero-enter {
+  from { opacity: 0; transform: translateY(34px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes hero-drift {
+  from { transform: scale(1); }
+  to { transform: scale(1.055); }
+}
+
+@keyframes orb-float {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(-22px, 18px, 0); }
+}
+
+@keyframes bounce-arrow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
+
+@keyframes label-pulse {
+  0%, 100% { box-shadow: 0 0 8px var(--electric-blue); }
+  50% { box-shadow: 0 0 21px var(--acid-green); }
+}
+
+.hero-video { animation: hero-drift 18s ease-in-out infinite alternate; }
+.nav { animation: hero-enter .75s .05s both cubic-bezier(.2,.7,.2,1); }
+.eyebrow { animation: hero-enter .75s .25s both cubic-bezier(.2,.7,.2,1); }
+.hero h1 { animation: hero-enter .9s .38s both cubic-bezier(.2,.7,.2,1); }
+.hero-bottom { animation: hero-enter .75s .56s both cubic-bezier(.2,.7,.2,1); }
+.scroll-note span { display: inline-block; animation: bounce-arrow 1.8s ease-in-out infinite; }
+.section-label::before { animation: label-pulse 2.8s ease-in-out infinite; }
+.footer-orb { animation: orb-float 11s ease-in-out infinite; }
+
+.portrait { transition: transform .55s cubic-bezier(.2,.7,.2,1), box-shadow .55s ease; }
+.portrait:hover { transform: translateY(-9px) rotate(-.45deg); }
+.project-info, .project-info .arrow { transition: transform .35s ease, color .35s ease; }
+.project:hover .project-info { transform: translateY(-7px); }
+.round-link { animation: orb-float 8s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,17 @@
+/* 保留证件照原有的蓝色背景与肤色。 */
+.portrait img {
+  filter: none;
+  opacity: 1;
+}
+
+/* 肖像容器与证件照保持固定竖版比例，任何屏幕方向均完整展示原图。 */
+.portrait {
+  height: auto;
+  aspect-ratio: 2 / 3;
+  background: #063481;
+}
+
+.portrait img {
+  object-fit: contain;
+  object-position: center;
+}

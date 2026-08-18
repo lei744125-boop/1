@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.npm-cache/
+edge-check-profile/
+edge-check-profile-2/
+.codex-video-tools/
+.codex-video-temp/
+*.log
+

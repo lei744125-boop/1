@@ -1,0 +1,16 @@
+/* 荧光绿作为页面的能量色，只落在信息层级与交互节点。 */
+:root { --acid-green: #b8ff32; --acid-green-soft: #d7ff82; }
+
+.hero h1 span,
+.section-label,
+.statistics strong span,
+.skill > span,
+.footer-mail em { color: var(--acid-green); }
+
+.eyebrow i { background: var(--acid-green); }
+.round-link { border-color: #54d7ff; color: #d9f7ff; }
+.round-link:hover, .round-link:focus-visible { background: #36c9f5; border-color: #36c9f5; color: #06131b; }
+.text-link { border-bottom-color: var(--acid-green); }
+.project:hover .project-cover { background: linear-gradient(180deg, transparent 32%, #0a1000dc); }
+.project:hover .project-info .arrow { color: var(--acid-green); }
+.footer-orb { background: radial-gradient(circle at 35% 35%, #e3ff9c 0, #b8ff32 12%, #527b25 30%, #17230f 57%, transparent 72%); }

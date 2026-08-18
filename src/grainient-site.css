@@ -1,0 +1,17 @@
+main { position: relative; overflow: clip; background: radial-gradient(circle at 72% 10%, #14213b 0, #090b0f 37%, #06080c 100%); }
+
+/* 内容区域变为半透明深色面板，让动态颗粒渐变隐约贯穿全站。 */
+.hero { background: rgba(5, 7, 12, .54); }
+.hero-shade { background: radial-gradient(circle at 64% 52%, transparent 0, #080b1155 40%, #06080ccc 100%), linear-gradient(90deg, #06080cc7 0%, #080b0f33 60%, #05070c8e); }
+.intro { background: rgba(8, 10, 15, .82); }
+.works { background: rgba(13, 16, 22, .84); }
+.capability { background: rgba(7, 9, 14, .83); }
+footer {
+  background:
+    radial-gradient(ellipse 85% 64% at 96% 6%, rgba(64, 116, 232, .24), transparent 68%),
+    radial-gradient(ellipse 88% 55% at 8% 110%, rgba(122, 82, 205, .2), transparent 70%),
+    radial-gradient(ellipse 48% 42% at 54% 48%, rgba(103, 255, 163, .06), transparent 76%),
+    linear-gradient(145deg, #090d14 0%, #10192a 47%, #17223a 100%);
+}
+
+.footer-orb { display: none; }

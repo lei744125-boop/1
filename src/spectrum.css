@@ -1,0 +1,64 @@
+/* 小面积的多色光谱，避免破坏暗色页面的秩序。 */
+:root { --electric-blue: #56a8ff; --violet: #a878ff; --magenta: #ff4db8; --amber: #ffb547; }
+
+.hero::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: 42vw;
+  height: 42vw;
+  right: -15vw;
+  bottom: -24vw;
+  border-radius: 50%;
+  background: conic-gradient(from 150deg, var(--acid-green), var(--electric-blue), var(--violet), var(--magenta), var(--acid-green));
+  filter: blur(70px);
+  opacity: .23;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.hero h1 span {
+  color: transparent;
+  background: linear-gradient(100deg, var(--acid-green) 0%, var(--electric-blue) 42%, var(--violet) 70%, var(--magenta) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.section-label::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 9px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--acid-green), var(--electric-blue), var(--magenta));
+  box-shadow: 0 0 16px var(--electric-blue);
+}
+
+.portrait { box-shadow: -8px 9px 0 #56a8ff, -16px 17px 0 #a878ff; }
+.portrait::before { content: ""; position: absolute; z-index: 1; inset: 0; background: linear-gradient(135deg, #56a8ff33, transparent 35%, #ff4db822); mix-blend-mode: color; pointer-events: none; }
+.projects .project:nth-child(2) { box-shadow: inset 0 0 0 1px #a878ff55; }
+.projects .project:nth-child(3) { box-shadow: inset 0 0 0 1px #ffb54755; }
+.project-info > span { color: var(--electric-blue); }
+.projects .project:nth-child(2) .project-info > span { color: var(--violet); }
+.projects .project:nth-child(3) .project-info > span { color: var(--amber); }
+.skill:nth-child(2) > span { color: var(--electric-blue); }
+.skill:nth-child(3) > span { color: var(--violet); }
+.skill:nth-child(4) > span { color: var(--magenta); }
+.footer-orb {
+  width: min(58vw, 820px);
+  right: -7%;
+  top: -4%;
+  background: radial-gradient(circle at 35% 35%, #d7ecff 0, #6195ec 18%, #2d5ba8 44%, #142345 64%, transparent 72%);
+  filter: blur(3px);
+  opacity: .72;
+}
+
+.hero-video {
+  opacity: .65;
+  filter: grayscale(70%) contrast(1.12) saturate(1.1);
+}
+
+.footer-mail::after { display: none; }
+
+@media (max-width: 900px) { .portrait { box-shadow: -5px 6px 0 #56a8ff, -10px 12px 0 #a878ff; } }

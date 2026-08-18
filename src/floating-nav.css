@@ -1,0 +1,25 @@
+.nav.is-floating {
+  position: fixed;
+  top: 18px;
+  left: 50%;
+  z-index: 20;
+  height: 68px;
+  padding: 0 28px;
+  transform: translateX(-50%);
+  background: rgba(10, 14, 22, .68);
+  border: 1px solid rgba(185, 213, 255, .24);
+  border-radius: 14px;
+  box-shadow: 0 16px 42px rgba(0, 0, 0, .27), inset 0 1px rgba(255, 255, 255, .08);
+  backdrop-filter: blur(20px) saturate(145%);
+  -webkit-backdrop-filter: blur(20px) saturate(145%);
+  animation: nav-float-in .36s cubic-bezier(.2,.7,.2,1) both;
+}
+
+@keyframes nav-float-in {
+  from { opacity: 0; transform: translate(-50%, -14px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+@media (max-width: 900px) {
+  .nav.is-floating { top: 12px; height: 60px; padding: 0 18px; border-radius: 11px; }
+}

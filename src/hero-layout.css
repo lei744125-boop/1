@@ -1,0 +1,43 @@
+/* 首页采用左侧叙事、右侧动态视觉、底部数据卡的构图。 */
+.hero-content { padding-bottom: 152px; }
+
+.hero-metrics {
+  position: absolute;
+  z-index: 3;
+  bottom: 31px;
+  left: 50%;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  align-items: center;
+  min-height: 116px;
+  padding: 24px 30px;
+  transform: translateX(-50%);
+  background: rgba(13, 19, 28, .58);
+  border: 1px solid rgba(197, 220, 255, .21);
+  border-radius: 20px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .25), inset 0 1px rgba(255, 255, 255, .08);
+  backdrop-filter: blur(22px) saturate(130%);
+  -webkit-backdrop-filter: blur(22px) saturate(130%);
+}
+
+.hero-metrics > div { min-height: 54px; padding: 0 30px; border-right: 1px solid rgba(255, 255, 255, .14); }
+.hero-metrics > div:first-child { padding-left: 0; }
+.hero-metrics small { display: block; margin-bottom: 9px; color: #aeb9c9; font: 10px "DM Mono"; letter-spacing: .11em; }
+.hero-metrics strong { font-size: 16px; font-weight: 500; letter-spacing: -.025em; }
+.hero-metrics strong span { color: var(--acid-green); }
+.hero-metrics p { display: inline; margin-left: 4px; color: #aeb9c9; font-size: 12px; }
+.hero-metrics > a { padding-left: 30px; color: var(--acid-green); font: 11px "DM Mono"; letter-spacing: .08em; white-space: nowrap; transition: transform .25s ease; }
+.hero-metrics > a:hover { transform: translateX(5px); }
+
+.scroll-note { bottom: 14px; z-index: 4; font-size: 8px; opacity: .72; }
+
+@media (max-width: 900px) {
+  .hero-content { padding-bottom: 135px; }
+  .hero-metrics { bottom: 28px; grid-template-columns: 1fr 1fr; min-height: 0; padding: 16px 18px; border-radius: 14px; }
+  .hero-metrics > div { min-height: 44px; padding: 0 14px; }
+  .hero-metrics > div:first-child { grid-column: span 2; padding: 0 0 13px; margin-bottom: 13px; border-bottom: 1px solid rgba(255, 255, 255, .14); border-right: 0; }
+  .hero-metrics > div:nth-child(3) { border-right: 0; }
+  .hero-metrics > a { display: none; }
+  .hero-metrics strong { font-size: 13px; }
+  .scroll-note { display: none; }
+}
